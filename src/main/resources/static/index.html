@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hyperliquid Markets</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div><span class="pulse"></span><strong>HYPERLIQUID</strong> <span class="muted">MARKET GRID</span></div>
+    <div class="controls">
+      <label>Intervalo <select id="interval">
+        <option value="5m">5m</option><option value="15m" selected>15m</option>
+        <option value="1h">1h</option><option value="4h">4h</option><option value="1d">1d</option>
+      </select></label>
+      <button id="refresh">Atualizar</button>
+      <span id="status">A ligar…</span>
+    </div>
+  </header>
+  <main id="grid"></main>
+  <script src="/app.js?v=2"></script>
+</body>
+</html>
